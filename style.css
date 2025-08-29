@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Pacifico&family=Righteous&display=swap');
+/*
+    font-family: "Pacifico", cursive;
+    font-family: "Righteous", sans-serif;
+    font-family: "PT Sans", sans-serif;
+*/
+body{
+    background-color: #F7ECDE !important;
+}
+*::selection{
+    background-color: #fec260;
+    color: #000;
+}
+.heading h1{
+    font-family: "Pacifico", cursive;
+    font-size: 3.125rem;
+}
+
+.heading h1::after{
+    content: '';
+    position: absolute;
+    bottom: 0.1875rem;
+    left: 0;
+    width: 100%;
+    height: 30%;
+    z-index: -1;
+    background-color: #fec260;
+    transition: all 0.3s ease-in-out;
+}
+.heading h1:hover::after{
+    height: 60%;
+}
+.books{
+    border-width: 0.125rem 0 0.125rem 0;
+    border-style: dotted;
+    border-color: #352e28;
+}
+.books h2{
+    font-family: "Righteous", sans-serif;
+    background-image: linear-gradient(to right, #3ca55c, #b5ac49);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 1.5625rem;
+}
+.form-control:focus {
+    color: var(--bs-body-color);
+    background-color: var(--bs-body-bg);
+    border-color: #d99c39;
+    outline: 0;
+    box-shadow: 0 0 0 4px rgba(254, 194, 96, .75) !important;
+}
+input::placeholder{
+    font-family: "PT Sans", sans-serif;
+    font-size: 1.125rem;
+}
+.form-label{
+    font-family: "PT Sans", sans-serif;
+    font-size: 1.0625rem;
+    font-weight: bold;
+}
+.books .btn{
+    background-color: #D1512D;
+    color: white;
+    font-family: "PT Sans", sans-serif;
+    font-size: 1.125rem;
+}
+.books .btn:hover{
+    background-color: #B03A16;
+    color: white;
+}
+.table{
+    font-family: "PT Sans", sans-serif;
+    font-size: 1.125rem;
+}
+.table a  {
+    background-color: #9EB23B;
+    color: white;
+    border: none;
+    border-radius: 0.3125rem;
+    padding: 0.4375rem 0.875rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+.table .visit:hover{
+    background-color: #8A9E23;
+}
+.table .delete{
+    background-color: #EB1D36;
+    color: white;
+    border: none;
+    border-radius: 0.3125rem;
+    padding: 0.4375rem 0.875rem;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+.table .delete:hover{
+    background-color: #D30820;
+}
+.box-info {
+  background-color: #0007;
+}
+
+.box-conent {
+  width: 31.25rem;
+  z-index: 10;
+}
+
+.box-conent p {
+  font-family: "PT Sans", sans-serif;
+  font-size: 1.3125rem;
+  line-height: 1.3;
+  color: #352e28;
+}
+
+.rules li {
+  font-size: 1.125rem;
+  padding-top: 0.625rem;
+}
+.rules i {
+  color: #bb4120;
+}
+
+.circles span {
+  display: block;
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.circles .red {
+  background-color: #f15f5d;
+}
+.circles .yellow {
+  background-color: #febe2e;
+}
+.circles .green {
+  background-color: #4db748;
+}
+.logo {
+  width: 2.5rem;
+}   
